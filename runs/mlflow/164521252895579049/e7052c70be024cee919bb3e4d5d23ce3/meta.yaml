@@ -1,0 +1,14 @@
+artifact_uri: /Users/bassembenhamed/Desktop/Projects/ADAS/Self Driving Cars/runs/mlflow/164521252895579049/e7052c70be024cee919bb3e4d5d23ce3/artifacts
+end_time: 1764675819386
+entry_point_name: ''
+experiment_id: '164521252895579049'
+lifecycle_stage: active
+run_id: e7052c70be024cee919bb3e4d5d23ce3
+run_name: yolov8_self_driving
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764617856785
+status: 3
+tags: []
+user_id: bassembenhamed

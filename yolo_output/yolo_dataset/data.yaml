@@ -1,0 +1,10 @@
+names:
+- car
+- truck
+- pedestrian
+- bicyclist
+- light
+nc: 5
+path: /Users/bassembenhamed/Desktop/Projects/ADAS/Self Driving Cars/yolo_output/yolo_dataset
+train: images/train
+val: images/val

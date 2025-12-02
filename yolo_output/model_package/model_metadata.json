@@ -1,0 +1,36 @@
+{
+  "model": {
+    "architecture": "YOLOv8n",
+    "task": "object_detection",
+    "classes": [
+      "car",
+      "truck",
+      "pedestrian",
+      "bicyclist",
+      "light"
+    ],
+    "num_classes": 5,
+    "input_size": [
+      640,
+      640
+    ],
+    "trained_on": "Self-Driving Cars Dataset (Udacity)"
+  },
+  "performance": {
+    "mAP50": 0.521163915566524,
+    "mAP50_95": 0.26146479774198034,
+    "precision": 0.6717426856937044,
+    "recall": 0.4853861491441447
+  },
+  "training": {
+    "epochs": 10,
+    "batch_size": 16,
+    "image_size": 640,
+    "optimizer": "auto"
+  },
+  "usage": {
+    "confidence_threshold": 0.25,
+    "nms_threshold": 0.45,
+    "recommended_conf": 0.3
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "class_to_idx": {
+    "car": 0,
+    "truck": 1,
+    "pedestrian": 2,
+    "bicyclist": 3,
+    "light": 4
+  },
+  "idx_to_class": {
+    "0": "car",
+    "1": "truck",
+    "2": "pedestrian",
+    "3": "bicyclist",
+    "4": "light"
+  }
+}
